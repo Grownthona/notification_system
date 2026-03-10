@@ -1,4 +1,4 @@
-# Catena Notification System
+# Notification System
 
 A production-ready notification system built with Go, supporting multiple notification channels (Email, SMS) with features like asynchronous processing via RabbitMQ, retry mechanisms, and a modular architecture.
 
